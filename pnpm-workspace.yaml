@@ -1,0 +1,9 @@
+# REKT Frontend v2.0 - Mono-repo Workspace
+# pnpm workspaces configuration
+
+packages:
+  # Applications
+  - 'apps/*'
+
+  # Shared packages
+  - 'packages/*'
